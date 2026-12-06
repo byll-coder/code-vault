@@ -5,7 +5,7 @@ import { formatDate } from "../utils/format";
 import Modal from "./Modal";
 import CodeBlock from "./CodeBlock";
 import CopyButton from "./CopyButton";
-import SnippetBadges from "./SnippetBadges";
+import SnippetBadges from "./Snippetbadges";
 
 export default function SnippetDetail({ snippet, actions, onClose }) {
   return (
