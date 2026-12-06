@@ -1,0 +1,44 @@
+/* src/styles/variables.css
+   Les "tokens" de design : couleurs, polices, arrondis.
+   Pour changer l'identité visuelle, on modifie uniquement ce fichier. */
+:root {
+  /* Fonds et bordures */
+  --bg: #101116;
+  --bg-2: #171923;
+  --card: #1d202b;
+  --border: #2b2e3b;
+  --border-hover: #434860;
+
+  /* Couleur principale : violet électrique */
+  --primary: #8b7cff;
+  --primary-hover: #7a6af0;
+  --primary-soft: rgba(139, 124, 255, 0.12);
+  --primary-text: #b3a9ff;
+
+  /* Textes */
+  --text: #f4f4f8;
+  --text-2: #9699a9;
+
+  /* États */
+  --success: #6fcf97;
+  --warning: #e0a458;
+  --danger: #e5646b;
+
+  /* Coloration du code */
+  --tok-keyword: #b3a9ff;
+  --tok-string: #8fd6a8;
+  --tok-number: #e0a458;
+  --tok-function: #7fb7ff;
+  --tok-comment: #6b6f85;
+
+  /* Polices */
+  --font-ui: "Inter", system-ui, sans-serif;
+  --font-code: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Arrondis, ombre et largeur de la sidebar */
+  --radius-sm: 7px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --sidebar-w: 248px;
+}
